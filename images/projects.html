@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #121212;
+            color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        nav {
+            background-color: #1e1e1e;
+            padding: 15px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #f0f0f0;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #333;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+        .project {
+            background-color: #1e1e1e;
+            border-radius: 12px;
+            width: 250px;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+            transition: transform 0.3s;
+        }
+        .project:hover {
+            transform: scale(1.05);
+        }
+        .project img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .resume-section {
+            text-align: center;
+            margin: 60px 20px;
+        }
+        .resume-section img {
+            width: 60%;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #1e1e1e;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>My Projects</h1>
+        <p>Celebrating who I am, where I come from, and what drives me.</p>
+    </header>
+
+    <main class="projects">
+        <section class="project">
+            <img src="https://st4.depositphotos.com/12417518/27011/i/1600/depositphotos_270117688-stock-photo-ecuador-and-united-states-two.jpg" alt="Ecuadorian Flag">
+            <h2>Ecuadorian Pride</h2>
+            <p>Ecuador — the country of dances, food, and deep faith. This country makes me proud of who I am and where my parents came from. Located on the equator, Ecuador’s heart is soccer, nature, and culture — just like me.</p>
+        </section>
+
+        <section class="project">
+            <img src="https://st4.depositphotos.com/3205183/20039/v/1600/depositphotos_200398188-stock-illustration-chiang-rai-thailand-may-big.jpg" alt="Cristiano Ronaldo">
+            <h2>Love for Soccer</h2>
+            <p>Soccer helps me cope with tough times and brings joy to my life. Watching my idol Cristiano Ronaldo since I was 12 taught me discipline, confidence, and strength — traits I carry with pride.</p>
+        </section>
+
+        <section class="project">
+            <img src="https://st4.depositphotos.com/1000602/20893/i/1600/depositphotos_208936408-stock-photo-kyiv-ukraine-may-2018-portrait.jpg" alt="Cristiano Ronaldo">
+            <h2>Cristiano Ronaldo Inspiration</h2>
+            <p>Ronaldo inspires me to be strong, open-minded, and hard-working. His mindset pushes me to keep going — to be better every day, on and off the field.</p>
+        </section>
+
+        <section class="project">
+            <img src="https://ibb.co/0pFLWmv9" alt="Boogie and Manche">
+            <h2>My Pets</h2>
+            <p>My pets Boogie (8), Manche (2), and Misho Misho (3) are my best friends. We go on walks together — yes, even the cat! They bring me comfort and happiness every day.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 | Web Page Design Project</p>
+    </footer>
+
+</body>
+</html>
